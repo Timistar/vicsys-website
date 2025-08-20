@@ -7,12 +7,13 @@ import {
   Routes,
   Route
 } from 'react-router-dom';
+
 // All pages
 import Home from './pages/Home';
 import Contact from './pages/Contact';
 import DemoProduct from './pages/DemoProduct';
 
-import {useDocTitle} from './components/CustomHook';
+import { useDocTitle } from './components/CustomHook';
 import ScrollToTop from './components/ScrollToTop';
 
 function App() {
@@ -23,14 +24,15 @@ function App() {
         duration: 1000,
         easing: 'ease-out-cubic',
       });
-    }
+    };
 
     window.addEventListener('load', () => {
       aos_init();
     });
   }, []);
 
-  useDocTitle("MLD | Molad e Konsult - Bespoke Web and Mobile Applications");
+  // ✨ Updated title for your company
+  useDocTitle("Vicsys Technology Solution | CCTV, Networking & Web Development");
 
   return (
     <>
@@ -46,6 +48,5 @@ function App() {
     </>
   );
 }
-
 
 export default App;

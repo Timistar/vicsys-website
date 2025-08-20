@@ -7,21 +7,31 @@ import Intro from '../components/Intro';
 import Portfolio from '../components/Portfolio';
 import Services from '../components/Services';
 
-
 const Home = () => {
     return (
         <>
+            {/* Hero Section: Company Name + Tagline */}
             <Hero />
+
+            {/* Company Intro */}
             <Intro />
+
+            {/* Our Services */}
             <Services />
+
+            {/* Portfolio / Projects */}
             <Portfolio />
+
+            {/* Clients Section */}
             <Clients />
+
+            {/* Call to Action */}
             <Cta/>
+
+            {/* Footer with Contact Info */}
             <Footer />
         </>
-
     )
 }
 
 export default Home;
-
